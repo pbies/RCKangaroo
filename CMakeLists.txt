@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.17)
 
 # Must be set before project(), because this project compiles a .cu file.
-set(CUDAToolkit_ROOT "/usr/local/cuda-12.8" CACHE PATH "CUDA Toolkit root")
+set(CUDAToolkit_ROOT "/usr/local/cuda-13.5" CACHE PATH "CUDA Toolkit root")
 set(CMAKE_CUDA_COMPILER "${CUDAToolkit_ROOT}/bin/nvcc" CACHE FILEPATH "CUDA compiler")
 
 project(rckangaroo
